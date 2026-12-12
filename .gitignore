@@ -1,0 +1,38 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+.npmrc
+.netrc
+
+# Data, caches and logs
+data/
+cache/
+caches/
+.cache/
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.log.*
+coverage/
+*.csv
+
+# Generated frontend and dependency directories
+node_modules/
+dist/
+.vite/
+
+# Workstation files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
